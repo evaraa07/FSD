@@ -1,1 +1,0 @@
-<h2>Student System</h2>
